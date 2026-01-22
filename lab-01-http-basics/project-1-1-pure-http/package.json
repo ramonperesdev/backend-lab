@@ -1,0 +1,25 @@
+{
+    "name": "pure-http-server",
+    "version": "1.0.0",
+    "type": "module",
+    "description": "Servidor HTTP puro com TypeScript e Node.js",
+    "main": "dist/server.js",
+    "scripts": {
+        "dev": "tsx watch src/server.ts",
+        "build": "tsc",
+        "start": "node dist/server.js"
+    },
+    "keywords": [
+        "http",
+        "server",
+        "nodejs",
+        "typescript"
+    ],
+    "author": "Ramon",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "tsx": "^4.0.0",
+        "typescript": "^5.0.0"
+    }
+}
